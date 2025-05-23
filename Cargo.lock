@@ -1006,11 +1006,11 @@ dependencies = [
 
 [[package]]
 name = "borsh"
-version = "1.5.1"
+version = "1.5.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6362ed55def622cddc70a4746a68554d7b687713770de539e59a739b249f8ed"
+checksum = "ad8646f98db542e39fc66e68a20b2144f6a732636df7c2354e74645faaa433ce"
 dependencies = [
- "borsh-derive 1.5.1",
+ "borsh-derive 1.5.7",
  "cfg_aliases",
 ]
 
@@ -1029,16 +1029,15 @@ dependencies = [
 
 [[package]]
 name = "borsh-derive"
-version = "1.5.1"
+version = "1.5.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c3ef8005764f53cd4dca619f5bf64cafd4664dada50ece25e4d81de54c80cc0b"
+checksum = "fdd1d3c0c2f5833f22386f252fe8ed005c7f59fdcddeef025c01b4c3b9fd9ac3"
 dependencies = [
  "once_cell",
  "proc-macro-crate 3.1.0",
  "proc-macro2",
  "quote",
  "syn 2.0.87",
- "syn_derive",
 ]
 
 [[package]]
@@ -5890,7 +5889,7 @@ dependencies = [
 name = "solana-banks-client"
 version = "2.1.21"
 dependencies = [
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "futures 0.3.31",
  "solana-banks-interface",
  "solana-banks-server",
@@ -6039,7 +6038,7 @@ name = "solana-borsh"
 version = "2.1.21"
 dependencies = [
  "borsh 0.10.3",
- "borsh 1.5.1",
+ "borsh 1.5.7",
 ]
 
 [[package]]
@@ -6897,7 +6896,7 @@ dependencies = [
 name = "solana-hash"
 version = "2.1.21"
 dependencies = [
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "bytemuck",
  "bytemuck_derive",
@@ -6935,7 +6934,7 @@ name = "solana-instruction"
 version = "2.1.21"
 dependencies = [
  "bincode",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "getrandom 0.2.10",
  "js-sys",
  "num-traits",
@@ -7396,7 +7395,7 @@ dependencies = [
  "bitflags 2.6.0",
  "blake3",
  "borsh 0.10.3",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "bv",
  "bytemuck",
@@ -7482,7 +7481,7 @@ dependencies = [
 name = "solana-program-error"
 version = "2.1.21"
 dependencies = [
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "num-traits",
  "serde",
  "serde_derive",
@@ -7587,7 +7586,7 @@ dependencies = [
  "anyhow",
  "arbitrary",
  "borsh 0.10.3",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "bytemuck",
  "bytemuck_derive",
@@ -7996,7 +7995,7 @@ dependencies = [
  "assert_matches",
  "bincode",
  "bitflags 2.6.0",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "bytemuck",
  "bytemuck_derive",
@@ -8077,7 +8076,7 @@ name = "solana-secp256k1-recover"
 version = "2.1.21"
 dependencies = [
  "anyhow",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "libsecp256k1",
  "solana-define-syscall",
  "solana-frozen-abi",
@@ -8138,7 +8137,7 @@ name = "solana-serialize-utils"
 version = "2.1.21"
 dependencies = [
  "bincode",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "rand 0.8.5",
  "serde",
  "solana-instruction",
@@ -8356,7 +8355,7 @@ dependencies = [
  "assert_matches",
  "base64 0.22.1",
  "bincode",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "clap 2.33.3",
  "crossbeam-channel",
@@ -8698,7 +8697,7 @@ dependencies = [
  "Inflector",
  "base64 0.22.1",
  "bincode",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bs58",
  "lazy_static",
  "log",
@@ -9086,7 +9085,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "68034596cf4804880d265f834af1ff2f821ad5293e41fa0f8f59086c181fc38e"
 dependencies = [
  "assert_matches",
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "num-derive",
  "num-traits",
  "solana-program",
@@ -9155,7 +9154,7 @@ version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e6166a591d93af33afd75bbd8573c5fd95fb1213f1bf254f0508c89fdb5ee156"
 dependencies = [
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "bytemuck",
  "bytemuck_derive",
  "solana-program",
@@ -9260,7 +9259,7 @@ version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c6c2318ddff97e006ed9b1291ebec0750a78547f870f62a69c56fe3b46a5d8fc"
 dependencies = [
- "borsh 1.5.1",
+ "borsh 1.5.7",
  "solana-program",
  "spl-discriminator",
  "spl-pod",
@@ -9380,18 +9379,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
-]
-
-[[package]]
-name = "syn_derive"
-version = "0.1.8"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1329189c02ff984e9736652b1631330da25eaa6bc639089ed4915d25446cbe7b"
-dependencies = [
- "proc-macro-error",
- "proc-macro2",
- "quote",
- "syn 2.0.87",
 ]
 
 [[package]]
